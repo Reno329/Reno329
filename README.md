@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey all, I'm Reno329 ✌️
 
-<!--
-**Reno329/Reno329** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · learning Hindi & Dutch
 
-Here are some ideas to get you started:
+> Hey folks, I'm a software developer. Building with Python & Flask. Native Hebrew, learning English. ✌️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Enjoys skateboarding. Collecting hobbies faster than time.
+
+**Which languages do you speak?**
+Speaks Danish & Malay.
+
+**What do you do?**
+I'm a security engineer. Stay curious. Based in Riga Latvia.
+
+**What are you working on right now?**
+Building a tool that scratches my own itch; Learning JavaScript and Kotlin.
